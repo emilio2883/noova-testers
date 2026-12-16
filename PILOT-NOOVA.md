@@ -34,6 +34,8 @@ El workflow necesita un modelo con visión. Elige **una** vía:
    - DeepSeek: `https://api.deepseek.com/anthropic`
    - Z.ai (GLM): `https://api.z.ai/api/anthropic`
    - Alibaba Qwen: `https://dashscope-intl.aliyuncs.com/apps/anthropic`
+
+> **DeepSeek V4.1 Flash (1017): SÍ sirve** — configurar `llm_base_url=https://api.deepseek.com/anthropic` y `model=deepseek-flash` (alias del V4.1-Flash-1017, **soporta imágenes**). **NO usar `deepseek-v4-pro`** (no procesa imágenes; devuelve `[Unsupported Image]`).
 2. Agrega el secret `LLM_API_KEY` (GitHub → Settings → Secrets → Actions, o `gh secret set LLM_API_KEY`).
 3. Asegura también `ARTIFACT_PASSPHRASE` (lo crea `setup.sh`) y el `results_public.pem` commiteado.
 
